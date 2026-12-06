@@ -1,0 +1,472 @@
+[
+{
+"word": "Oksigen",
+"start": 0.0,
+"end": 0.57
+},
+{
+"word": "hilang",
+"start": 0.57,
+"end": 0.96
+},
+{
+"word": "Cuma",
+"start": 1.36,
+"end": 1.69
+},
+{
+"word": "lima",
+"start": 1.69,
+"end": 2.03
+},
+{
+"word": "detik",
+"start": 2.03,
+"end": 2.36
+},
+{
+"word": "Kamu",
+"start": 2.59,
+"end": 2.83
+},
+{
+"word": "pikir",
+"start": 2.83,
+"end": 3.08
+},
+{
+"word": "semua",
+"start": 3.08,
+"end": 3.32
+},
+{
+"word": "orang",
+"start": 3.32,
+"end": 3.56
+},
+{
+"word": "langsung",
+"start": 3.56,
+"end": 3.81
+},
+{
+"word": "pingsan",
+"start": 3.81,
+"end": 4.05
+},
+{
+"word": "Salah",
+"start": 4.44,
+"end": 4.92
+},
+{
+"word": "Darahmu",
+"start": 5.26,
+"end": 5.71
+},
+{
+"word": "masih",
+"start": 5.71,
+"end": 6.0
+},
+{
+"word": "menyimpan",
+"start": 6.0,
+"end": 6.45
+},
+{
+"word": "cukup",
+"start": 6.45,
+"end": 6.75
+},
+{
+"word": "oksigen",
+"start": 6.75,
+"end": 7.19
+},
+{
+"word": "untuk",
+"start": 7.19,
+"end": 7.49
+},
+{
+"word": "bertahan",
+"start": 7.49,
+"end": 7.94
+},
+{
+"word": "Bahayanya",
+"start": 8.16,
+"end": 8.69
+},
+{
+"word": "justru",
+"start": 8.69,
+"end": 8.95
+},
+{
+"word": "kalau",
+"start": 8.95,
+"end": 9.21
+},
+{
+"word": "kamu",
+"start": 9.21,
+"end": 9.47
+},
+{
+"word": "menarik",
+"start": 9.47,
+"end": 9.86
+},
+{
+"word": "napas",
+"start": 9.86,
+"end": 10.12
+},
+{
+"word": "Udara",
+"start": 10.35,
+"end": 10.77
+},
+{
+"word": "tanpa",
+"start": 10.77,
+"end": 11.05
+},
+{
+"word": "oksigen",
+"start": 11.05,
+"end": 11.48
+},
+{
+"word": "malah",
+"start": 11.48,
+"end": 11.76
+},
+{
+"word": "menyedot",
+"start": 11.76,
+"end": 12.19
+},
+{
+"word": "oksigen",
+"start": 12.19,
+"end": 12.61
+},
+{
+"word": "keluar",
+"start": 12.61,
+"end": 12.89
+},
+{
+"word": "dari",
+"start": 12.89,
+"end": 13.17
+},
+{
+"word": "darahmu",
+"start": 13.17,
+"end": 13.6
+},
+{
+"word": "Jadi",
+"start": 13.83,
+"end": 14.14
+},
+{
+"word": "tahan",
+"start": 14.37,
+"end": 14.69
+},
+{
+"word": "napas",
+"start": 14.69,
+"end": 15.0
+},
+{
+"word": "Tekanan",
+"start": 15.23,
+"end": 15.59
+},
+{
+"word": "udara",
+"start": 15.59,
+"end": 15.95
+},
+{
+"word": "langsung",
+"start": 15.95,
+"end": 16.19
+},
+{
+"word": "turun",
+"start": 16.19,
+"end": 16.42
+},
+{
+"word": "seperlima",
+"start": 16.42,
+"end": 16.9
+},
+{
+"word": "Telingamu",
+"start": 17.13,
+"end": 17.68
+},
+{
+"word": "berbunyi",
+"start": 17.68,
+"end": 18.09
+},
+{
+"word": "pop",
+"start": 18.09,
+"end": 18.22
+},
+{
+"word": "seperti",
+"start": 18.45,
+"end": 18.87
+},
+{
+"word": "di",
+"start": 18.87,
+"end": 19.0
+},
+{
+"word": "pesawat",
+"start": 19.0,
+"end": 19.42
+},
+{
+"word": "yang",
+"start": 19.42,
+"end": 19.56
+},
+{
+"word": "lepas",
+"start": 19.56,
+"end": 19.84
+},
+{
+"word": "landas",
+"start": 19.84,
+"end": 20.11
+},
+{
+"word": "Lalu",
+"start": 20.34,
+"end": 20.68
+},
+{
+"word": "semua",
+"start": 20.68,
+"end": 21.01
+},
+{
+"word": "api",
+"start": 21.01,
+"end": 21.35
+},
+{
+"word": "di",
+"start": 21.35,
+"end": 21.52
+},
+{
+"word": "Bumi",
+"start": 21.52,
+"end": 21.85
+},
+{
+"word": "padam",
+"start": 21.85,
+"end": 22.19
+},
+{
+"word": "bersamaan",
+"start": 22.19,
+"end": 22.69
+},
+{
+"word": "Kompor",
+"start": 22.92,
+"end": 23.26
+},
+{
+"word": "lilin",
+"start": 23.26,
+"end": 23.6
+},
+{
+"word": "kebakaran",
+"start": 23.83,
+"end": 24.93
+},
+{
+"word": "hutan",
+"start": 24.93,
+"end": 25.37
+},
+{
+"word": "Mobil",
+"start": 25.59,
+"end": 25.91
+},
+{
+"word": "dan",
+"start": 25.91,
+"end": 26.07
+},
+{
+"word": "motor",
+"start": 26.07,
+"end": 26.39
+},
+{
+"word": "mogok",
+"start": 26.39,
+"end": 26.72
+},
+{
+"word": "di",
+"start": 26.72,
+"end": 26.88
+},
+{
+"word": "tengah",
+"start": 26.88,
+"end": 27.2
+},
+{
+"word": "jalan",
+"start": 27.2,
+"end": 27.52
+},
+{
+"word": "Mesin",
+"start": 27.74,
+"end": 28.02
+},
+{
+"word": "pesawat",
+"start": 28.02,
+"end": 28.43
+},
+{
+"word": "mati",
+"start": 28.43,
+"end": 28.7
+},
+{
+"word": "di",
+"start": 28.7,
+"end": 28.84
+},
+{
+"word": "udara",
+"start": 28.84,
+"end": 29.25
+},
+{
+"word": "Detik",
+"start": 29.69,
+"end": 29.97
+},
+{
+"word": "kelima",
+"start": 29.97,
+"end": 30.39
+},
+{
+"word": "oksigen",
+"start": 30.62,
+"end": 31.0
+},
+{
+"word": "kembali",
+"start": 31.0,
+"end": 31.38
+},
+{
+"word": "Dan",
+"start": 31.61,
+"end": 31.75
+},
+{
+"word": "jutaan",
+"start": 31.75,
+"end": 32.04
+},
+{
+"word": "orang",
+"start": 32.04,
+"end": 32.33
+},
+{
+"word": "harus",
+"start": 32.33,
+"end": 32.62
+},
+{
+"word": "menyalakan",
+"start": 32.62,
+"end": 33.2
+},
+{
+"word": "ulang",
+"start": 33.2,
+"end": 33.49
+},
+{
+"word": "mesinnya",
+"start": 33.49,
+"end": 33.93
+},
+{
+"word": "Kalau",
+"start": 34.16,
+"end": 34.38
+},
+{
+"word": "ini",
+"start": 34.38,
+"end": 34.6
+},
+{
+"word": "terjadi",
+"start": 34.6,
+"end": 34.93
+},
+{
+"word": "kamu",
+"start": 35.17,
+"end": 35.41
+},
+{
+"word": "sedang",
+"start": 35.41,
+"end": 35.66
+},
+{
+"word": "ngapain",
+"start": 35.66,
+"end": 35.9
+},
+{
+"word": "Tulis",
+"start": 36.13,
+"end": 36.4
+},
+{
+"word": "di",
+"start": 36.4,
+"end": 36.54
+},
+{
+"word": "komentar",
+"start": 36.54,
+"end": 36.95
+}
+]

@@ -202,6 +202,10 @@ function faceSvg(P, g) {
     out.push(`<clipPath id="${g.id("mc")}"><path d="${d}"/></clipPath><g clip-path="url(#${g.id("mc")})"><rect x="${f(x0)}" y="${f(y0)}" width="${f(gw)}" height="${f(gh * 0.28)}" fill="#fff"/><ellipse cx="${f(mx)}" cy="${f(y0 + gh * 1.02)}" rx="${f(gw * 0.34)}" ry="${f(gh * 0.38)}" fill="#e8667a"/></g>`);
     out.push(`<path d="${d}" fill="none" stroke="${INK}" stroke-width="${f(mt)}" stroke-linejoin="round"/>`);
   }
+  else if (mo === "puff") { // lips pressed, cheeks blown up (holding breath)
+    for (const q of [-1, 1]) out.push(`<ellipse cx="${f(mx + q * 0.2 * W)}" cy="${f(my - 0.02 * W)}" rx="${f(0.14 * W)}" ry="${f(0.12 * W)}" fill="${P.skin}" stroke="${INK}" stroke-width="${f(mt * 0.7)}"/><ellipse cx="${f(mx + q * 0.22 * W)}" cy="${f(my - 0.04 * W)}" rx="${f(0.05 * W)}" ry="${f(0.035 * W)}" fill="#f07a7a" opacity="0.55"/>`);
+    out.push(`<path d="M${f(mx - 0.035 * W)},${f(my)} Q${f(mx)},${f(my - 0.02 * W)} ${f(mx + 0.035 * W)},${f(my)}" fill="none" stroke="${mcol}" stroke-width="${f(mt)}" stroke-linecap="round"/>`);
+  }
   else if (mo === "shockO") {
     out.push(`<ellipse cx="${f(mx)}" cy="${f(my + 0.04 * W)}" rx="${f(0.05 * W)}" ry="${f(0.075 * W)}" fill="#3a1220" stroke="${INK}" stroke-width="${f(mt)}"/><ellipse cx="${f(mx)}" cy="${f(my + 0.085 * W)}" rx="${f(0.03 * W)}" ry="${f(0.022 * W)}" fill="#e8667a"/>`);
   }
@@ -218,6 +222,8 @@ const MOODS = {
   angry:   { brow: { ang: -20, h: 0.004, dy: 0.012 }, eyeStyle: "ring", open: 0.78, lid: 0.3, look: 0, mouth: "grin" },
   shout:   { brow: { ang: -18, h: 0.004, dy: 0.0 }, eyeStyle: "ring", open: 0.85, lid: 0.18, mouth: "laugh", mdy: -0.01 },
   strain:  { brow: { ang: 12, h: 0.006, dy: -0.01 }, eyeStyle: "ring", open: 0.9, lid: 0.12, look: 1, mouth: "laugh", mdy: -0.02 },
+  puff:    { brow: { ang: 10, h: 0.01, dy: -0.025 }, eyeStyle: "ring", ring: 1.12, open: 1.05, pupil: 0.8, mouth: "puff" },
+  gasp:    { brow: { ang: 6, h: 0.02, dy: -0.05 }, eyeStyle: "ring", ring: 1.15, open: 1.05, pupil: 0.8, lookY: 0, mouth: "shockO" },
   smirk:   { brow: { ang: 0, h: 0.01, dy: -0.005, asym: -0.025 }, mouth: "smirk" },
 };
 

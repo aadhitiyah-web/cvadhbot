@@ -1,0 +1,19 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden;width:720px;height:1280px;font-family:"Arial Black",Inter,Arial,Helvetica,sans-serif}#stage{position:absolute;left:0;top:0;width:720px;height:1280px}canvas{display:block;width:720px!important;height:1280px!important}
+#cap{position:absolute;left:50%;top:900px;width:660px;text-align:center;font-weight:900;font-size:82px;line-height:1.04;color:#fff;paint-order:stroke fill;-webkit-text-stroke:14px #0b0b14;letter-spacing:0.5px;transform-origin:50% 50%;text-shadow:0 5px 0 rgba(0,0,0,.35)}
+.pill{position:absolute;left:50%;top:84px;transform:translateX(-50%);padding:10px 30px;border-radius:44px;font-size:52px;font-weight:900;color:#fff;border:6px solid #0b0b14;box-shadow:0 6px 0 rgba(0,0,0,.35);white-space:nowrap}
+.pill.ok{background:#2fae5c}.pill.bad{background:#e0323a}
+.panel{position:absolute;left:50%;transform:translateX(-50%);top:168px;width:500px;padding:10px 22px 14px;border-radius:26px;background:rgba(14,16,28,.82);border:5px solid #0b0b14;color:#fff;opacity:0}
+.panel .t{font-size:26px;letter-spacing:1px;color:#cfe0ff}.panel .v{font-size:46px;line-height:1.1}.bar{margin-top:8px;height:26px;border-radius:13px;background:#3a3f55;overflow:hidden;border:3px solid #0b0b14}.bar i{display:block;height:100%;background:#3ad07a}
+#pop{position:absolute;display:none;font-size:96px;font-weight:900;color:#ffe03a;paint-order:stroke fill;-webkit-text-stroke:16px #0b0b14;text-shadow:0 6px 0 rgba(0,0,0,.35)}
+#detik{position:absolute;display:none;left:50%;top:300px;font-size:120px;font-weight:900;color:#fff;paint-order:stroke fill;-webkit-text-stroke:18px #0b0b14;white-space:nowrap;text-shadow:0 8px 0 rgba(0,0,0,.35)}
+#cmt{position:absolute;display:none;left:50%;top:150px;transform-origin:50% 100%;background:#fff;border:6px solid #0b0b14;border-radius:36px;padding:14px 34px;font-size:50px;color:#0b0b14;white-space:nowrap;box-shadow:0 6px 0 rgba(0,0,0,.35)}
+#cmt:after{content:"";position:absolute;left:46%;bottom:-34px;border:18px solid transparent;border-top:22px solid #0b0b14}
+</style>
+<div id="stage"></div>
+<div id="o2" class="pill ok"><b>O₂</b> 21%</div>
+<div id="blood" class="panel"><div class="t">OKSIGEN DALAM DARAH</div><div class="v" id="bloodv">98%</div><div class="bar"><i id="bloodbar"></i></div></div>
+<div id="press" class="panel"><div class="t">TEKANAN UDARA</div><div class="v" id="pressv">1,00 atm</div><div class="bar"><i id="pressbar" style="background:#4aa8ff"></i></div></div>
+<div id="pop">POP!</div><div id="detik">DETIK 5</div><div id="cmt">💬 Tulis di komentar</div>
+<div id="cap"></div>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module" src="/oxVideo.js"></script>
