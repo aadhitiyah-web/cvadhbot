@@ -20,3 +20,11 @@
 - Dark/unlit sprites look pasted: tint actors by scene light (night blue / alarm red / power-cut dim).
 - Camera readability: portrait 9:16 has horizontal coverage = 56% of vertical; two actors need dist >= 5 m at fov ~55. Always run audit.mjs (raycast occlusion per frame) + a 0.5 s contact sheet before final render.
 - Never put the camera on the side of a raised hatch lid / behind columns that sit directly in front of statues; never route a camera path through slabs, rope, A-frame posts.
+
+## Hawthorne video lessons (self-caught during build)
+- Rig scale: shoulders sit at ~0.85 m and arms reach only ~0.4 m (big heads, short limbs). Scale furniture to the rig (bench top 0.64 m, knob at shoulder height), never to real-world sizes.
+- No tall back boards / panels behind a workbench: they hide the workers' torsos and faces from every front camera.
+- Standing grips (knob, lever): use reach-IK (arm computed from body to target in sprite space) THEN placeByHand, and keep the feet on the floor — placeByHand alone makes the body float.
+- Catmull overshoot on macro holds: put a duplicate key ~0.15 s inside each end of a close-up hold, or the camera drifts into the prop.
+- Wall text (signs) must sit above the caption zone in frame; otherwise the caption covers it.
+- Non-English VO: tools/voice/align_id.py (silence segments + syllable timing) works offline when the ASR model download is blocked.
