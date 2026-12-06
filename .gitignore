@@ -2,3 +2,6 @@ node_modules/
 out/
 *.png.tmp
 __pycache__/
+*.wav
+*.mp3
+*.mp4

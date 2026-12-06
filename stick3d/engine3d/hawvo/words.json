@@ -1,0 +1,647 @@
+[
+{
+"word": "Lampu",
+"start": 0.0,
+"end": 0.32
+},
+{
+"word": "pabrik",
+"start": 0.32,
+"end": 0.65
+},
+{
+"word": "diredupkan",
+"start": 0.65,
+"end": 1.29
+},
+{
+"word": "lagi",
+"start": 1.29,
+"end": 1.62
+},
+{
+"word": "Dua",
+"start": 2.22,
+"end": 2.43
+},
+{
+"word": "pekerja",
+"start": 2.43,
+"end": 3.04
+},
+{
+"word": "di",
+"start": 3.04,
+"end": 3.25
+},
+{
+"word": "Hawthorne",
+"start": 3.25,
+"end": 3.66
+},
+{
+"word": "Works",
+"start": 3.66,
+"end": 3.86
+},
+{
+"word": "dekat",
+"start": 3.86,
+"end": 4.27
+},
+{
+"word": "Chicago",
+"start": 4.27,
+"end": 4.89
+},
+{
+"word": "kini",
+"start": 5.32,
+"end": 5.59
+},
+{
+"word": "merakit",
+"start": 5.59,
+"end": 6.0
+},
+{
+"word": "komponen",
+"start": 6.0,
+"end": 6.42
+},
+{
+"word": "telepon",
+"start": 6.42,
+"end": 6.83
+},
+{
+"word": "dalam",
+"start": 6.83,
+"end": 7.1
+},
+{
+"word": "cahaya",
+"start": 7.1,
+"end": 7.51
+},
+{
+"word": "seterang",
+"start": 7.51,
+"end": 7.93
+},
+{
+"word": "sinar",
+"start": 7.93,
+"end": 8.2
+},
+{
+"word": "bulan",
+"start": 8.2,
+"end": 8.47
+},
+{
+"word": "Para",
+"start": 9.21,
+"end": 9.49
+},
+{
+"word": "peneliti",
+"start": 9.49,
+"end": 10.06
+},
+{
+"word": "menunggu",
+"start": 10.06,
+"end": 10.49
+},
+{
+"word": "angka",
+"start": 10.49,
+"end": 10.77
+},
+{
+"word": "produksi",
+"start": 10.77,
+"end": 11.2
+},
+{
+"word": "anjlok",
+"start": 11.2,
+"end": 11.49
+},
+{
+"word": "Angkanya",
+"start": 12.24,
+"end": 12.75
+},
+{
+"word": "malah",
+"start": 12.75,
+"end": 13.08
+},
+{
+"word": "naik",
+"start": 13.08,
+"end": 13.25
+},
+{
+"word": "Tahun",
+"start": 14.04,
+"end": 14.35
+},
+{
+"word": "1920-an",
+"start": 14.35,
+"end": 16.16
+},
+{
+"word": "itu",
+"start": 16.16,
+"end": 16.46
+},
+{
+"word": "tujuan",
+"start": 16.72,
+"end": 16.96
+},
+{
+"word": "mereka",
+"start": 16.96,
+"end": 17.33
+},
+{
+"word": "sederhana",
+"start": 17.33,
+"end": 17.82
+},
+{
+"word": "mencari",
+"start": 18.28,
+"end": 18.78
+},
+{
+"word": "terang",
+"start": 18.78,
+"end": 19.12
+},
+{
+"word": "lampu",
+"start": 19.12,
+"end": 19.45
+},
+{
+"word": "yang",
+"start": 19.45,
+"end": 19.62
+},
+{
+"word": "paling",
+"start": 19.62,
+"end": 19.95
+},
+{
+"word": "ideal",
+"start": 19.95,
+"end": 20.28
+},
+{
+"word": "Lampu",
+"start": 20.96,
+"end": 21.27
+},
+{
+"word": "dibuat",
+"start": 21.27,
+"end": 21.59
+},
+{
+"word": "lebih",
+"start": 21.59,
+"end": 21.9
+},
+{
+"word": "terang",
+"start": 21.9,
+"end": 22.21
+},
+{
+"word": "produksi",
+"start": 22.64,
+"end": 23.1
+},
+{
+"word": "naik",
+"start": 23.1,
+"end": 23.25
+},
+{
+"word": "Lampu",
+"start": 23.75,
+"end": 24.0
+},
+{
+"word": "dibuat",
+"start": 24.0,
+"end": 24.26
+},
+{
+"word": "lebih",
+"start": 24.26,
+"end": 24.52
+},
+{
+"word": "redup",
+"start": 24.52,
+"end": 24.77
+},
+{
+"word": "produksi",
+"start": 25.2,
+"end": 25.83
+},
+{
+"word": "tetap",
+"start": 25.83,
+"end": 26.24
+},
+{
+"word": "naik",
+"start": 26.24,
+"end": 26.45
+},
+{
+"word": "Kelompok",
+"start": 27.19,
+"end": 27.57
+},
+{
+"word": "pembanding",
+"start": 27.57,
+"end": 27.96
+},
+{
+"word": "yang",
+"start": 27.96,
+"end": 28.08
+},
+{
+"word": "lampunya",
+"start": 28.08,
+"end": 28.47
+},
+{
+"word": "tidak",
+"start": 28.47,
+"end": 28.72
+},
+{
+"word": "disentuh",
+"start": 28.72,
+"end": 29.1
+},
+{
+"word": "sama",
+"start": 29.1,
+"end": 29.36
+},
+{
+"word": "sekali",
+"start": 29.36,
+"end": 29.74
+},
+{
+"word": "juga",
+"start": 29.74,
+"end": 30.0
+},
+{
+"word": "ikut",
+"start": 30.0,
+"end": 30.25
+},
+{
+"word": "makin",
+"start": 30.25,
+"end": 30.51
+},
+{
+"word": "rajin",
+"start": 30.51,
+"end": 30.76
+},
+{
+"word": "Jam",
+"start": 31.35,
+"end": 31.5
+},
+{
+"word": "istirahat",
+"start": 31.5,
+"end": 32.08
+},
+{
+"word": "ditambah",
+"start": 32.08,
+"end": 32.52
+},
+{
+"word": "lalu",
+"start": 32.88,
+"end": 33.15
+},
+{
+"word": "dihapus",
+"start": 33.15,
+"end": 33.56
+},
+{
+"word": "Produksi",
+"start": 34.0,
+"end": 34.38
+},
+{
+"word": "tetap",
+"start": 34.38,
+"end": 34.63
+},
+{
+"word": "tinggi",
+"start": 34.63,
+"end": 34.88
+},
+{
+"word": "Hanya",
+"start": 35.32,
+"end": 35.61
+},
+{
+"word": "satu",
+"start": 35.61,
+"end": 35.9
+},
+{
+"word": "hal",
+"start": 35.9,
+"end": 36.05
+},
+{
+"word": "yang",
+"start": 36.05,
+"end": 36.2
+},
+{
+"word": "tidak",
+"start": 36.2,
+"end": 36.49
+},
+{
+"word": "pernah",
+"start": 36.49,
+"end": 36.78
+},
+{
+"word": "berubah",
+"start": 36.78,
+"end": 37.22
+},
+{
+"word": "Setiap",
+"start": 37.66,
+"end": 38.05
+},
+{
+"word": "hari",
+"start": 38.05,
+"end": 38.44
+},
+{
+"word": "ada",
+"start": 38.77,
+"end": 39.05
+},
+{
+"word": "orang",
+"start": 39.05,
+"end": 39.33
+},
+{
+"word": "berpapan",
+"start": 39.33,
+"end": 39.74
+},
+{
+"word": "klip",
+"start": 39.74,
+"end": 39.88
+},
+{
+"word": "berdiri",
+"start": 39.88,
+"end": 40.3
+},
+{
+"word": "di",
+"start": 40.3,
+"end": 40.44
+},
+{
+"word": "dekat",
+"start": 40.44,
+"end": 40.71
+},
+{
+"word": "meja",
+"start": 40.71,
+"end": 40.99
+},
+{
+"word": "mereka",
+"start": 40.99,
+"end": 41.41
+},
+{
+"word": "mencatat",
+"start": 41.79,
+"end": 42.24
+},
+{
+"word": "setiap",
+"start": 42.24,
+"end": 42.54
+},
+{
+"word": "gerakan",
+"start": 42.54,
+"end": 42.99
+},
+{
+"word": "Para",
+"start": 43.77,
+"end": 44.07
+},
+{
+"word": "pekerja",
+"start": 44.07,
+"end": 44.51
+},
+{
+"word": "itu",
+"start": 44.51,
+"end": 44.81
+},
+{
+"word": "tidak",
+"start": 44.81,
+"end": 45.1
+},
+{
+"word": "sedang",
+"start": 45.1,
+"end": 45.4
+},
+{
+"word": "bereaksi",
+"start": 45.4,
+"end": 45.84
+},
+{
+"word": "pada",
+"start": 45.84,
+"end": 46.14
+},
+{
+"word": "lampu",
+"start": 46.14,
+"end": 46.43
+},
+{
+"word": "Mereka",
+"start": 46.43,
+"end": 46.88
+},
+{
+"word": "bereaksi",
+"start": 46.88,
+"end": 47.32
+},
+{
+"word": "karena",
+"start": 47.32,
+"end": 47.76
+},
+{
+"word": "tahu",
+"start": 47.76,
+"end": 48.06
+},
+{
+"word": "sedang",
+"start": 48.06,
+"end": 48.35
+},
+{
+"word": "diperhatikan",
+"start": 48.35,
+"end": 49.09
+},
+{
+"word": "Puluhan",
+"start": 49.89,
+"end": 50.37
+},
+{
+"word": "tahun",
+"start": 50.37,
+"end": 50.68
+},
+{
+"word": "kemudian",
+"start": 50.68,
+"end": 51.16
+},
+{
+"word": "gejala",
+"start": 51.16,
+"end": 51.63
+},
+{
+"word": "itu",
+"start": 51.63,
+"end": 51.95
+},
+{
+"word": "diberi",
+"start": 51.95,
+"end": 52.42
+},
+{
+"word": "nama",
+"start": 52.42,
+"end": 52.74
+},
+{
+"word": "efek",
+"start": 52.74,
+"end": 53.05
+},
+{
+"word": "Hawthorne",
+"start": 53.05,
+"end": 53.37
+},
+{
+"word": "Dan",
+"start": 54.07,
+"end": 54.25
+},
+{
+"word": "sejak",
+"start": 54.25,
+"end": 54.6
+},
+{
+"word": "kalimat",
+"start": 54.6,
+"end": 55.12
+},
+{
+"word": "pertama",
+"start": 55.12,
+"end": 55.65
+},
+{
+"word": "tadi",
+"start": 55.65,
+"end": 56.0
+},
+{
+"word": "posisi",
+"start": 56.31,
+"end": 56.7
+},
+{
+"word": "dudukmu",
+"start": 56.7,
+"end": 57.1
+},
+{
+"word": "sudah",
+"start": 57.1,
+"end": 57.37
+},
+{
+"word": "sedikit",
+"start": 57.37,
+"end": 57.76
+},
+{
+"word": "lebih",
+"start": 57.76,
+"end": 58.03
+},
+{
+"word": "tegak",
+"start": 58.03,
+"end": 58.29
+}
+]
