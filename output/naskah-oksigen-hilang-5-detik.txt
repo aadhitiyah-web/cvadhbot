@@ -1,0 +1,46 @@
+NASKAH: BAGAIMANA JIKA OKSIGEN HILANG 5 DETIK SAJA?
+Target durasi: 33–38 detik  |  ±85 kata  |  Format: Shorts 9:16
+
+=== VOICEOVER (baca persis seperti ini) ===
+
+Oksigen hilang. Cuma lima detik.
+
+Kamu pikir semua orang langsung pingsan? Salah. Darahmu masih menyimpan cukup oksigen untuk bertahan.
+
+Bahayanya justru kalau kamu menarik napas. Udara tanpa oksigen malah menyedot oksigen keluar dari darahmu. Jadi, tahan napas.
+
+Tekanan udara langsung turun seperlima. Telingamu berbunyi "pop", seperti di pesawat yang lepas landas.
+
+Lalu semua api di Bumi padam bersamaan. Kompor, lilin, kebakaran hutan. Mobil dan motor mogok di tengah jalan. Mesin pesawat mati di udara.
+
+Detik kelima, oksigen kembali. Dan jutaan orang harus menyalakan ulang mesinnya.
+
+Kalau ini terjadi, kamu sedang ngapain? Tulis di komentar.
+
+=== ARAHAN REKAM ===
+- Kalimat pertama pendek dan tegas, beri jeda ±0,5 detik setelah "Oksigen hilang."
+- "Salah." diucapkan tajam, lalu jeda singkat.
+- "Jadi, tahan napas." pelan, setengah berbisik.
+- Bagian api padam: tempo naik, daftar "Kompor, lilin, kebakaran hutan" dibaca cepat.
+- "Detik kelima, oksigen kembali." lega, tempo turun.
+- Pertanyaan penutup santai, seperti mengajak ngobrol.
+
+=== RENCANA VISUAL (Stick3D, satu kamera kontinu, cast baru) ===
+0–3 s    Jalan kota siang hari. Teks layar besar "OKSIGEN: 0%" dan hitung mundur 5…4…
+3–8 s    Seorang pejalan kaki membeku, menahan napas, pipi menggembung. Orang-orang tetap berdiri.
+8–14 s   Close-up dada & mulut: ikon panah oksigen keluar saat ia mencoba menarik napas -> buru-buru tutup mulut.
+14–18 s  Gelembung tekanan / garis getar di telinga, karakter memegang telinga.
+18–27 s  Rangkaian cepat: api kompor warung padam, lilin di meja padam, motor & mobil berhenti mendadak, pesawat di langit terdiam.
+27–31 s  Hitung mundur sampai 0, warna kembali, semua orang menghembuskan napas lega; pengendara men-starter ulang motornya.
+31–35 s  Karakter menoleh ke kamera, mengangkat bahu. Teks: "KAMU SEDANG NGAPAIN?"
+
+=== JUDUL (pilih satu, < 50 karakter) ===
+1. Bagaimana Jika Oksigen Hilang 5 Detik Saja?
+2. Oksigen Hilang 5 Detik, Apa yang Terjadi?
+3. Jangan Tarik Napas Kalau Oksigen Hilang!
+
+=== CATATAN FAKTA ===
+- Asumsi: yang hilang hanya oksigen di udara (bukan oksigen di air, batu, atau tubuh).
+- Oksigen ±21% udara -> tekanan udara turun ±seperlima, setara naik mendadak ke ketinggian ±2 km: telinga "pop", tidak sampai pecah.
+- Menghirup udara tanpa oksigen membuat oksigen berpindah dari darah ke paru-paru; karena itu menahan napas lebih aman daripada bernapas.
+- Pembakaran butuh oksigen: api, mesin bensin/diesel, dan mesin jet padam. Pilot memang punya prosedur menyalakan ulang mesin di udara.
